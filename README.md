@@ -1,7 +1,7 @@
 [![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://rishavchanda.io)
 <h1 align="center">Hi There😉</h1>
 
-🚀 Hey GitHub Enthusiasts ! Here is Pranav From Planet Earth 🌏 How Are You Mate !
+🚀 Hey GitHub Enthusiasts ! Here is Bhushan From Planet Earth 🌏 How Are You Mate !
 
 ### Working On ⚡️
 - Tweaking This [Readme file 🔎](https://github.com/SaikrishnShelar/SaikrishnShelar.git) For Optimal Engagement
