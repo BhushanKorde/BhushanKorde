@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 60"><title>Email</title><style>text{font-family:Consolas,Menlo,monospace}.r{animation:r linear infinite;opacity:.22}@keyframes r{from{transform:translateY(-330px)}to{transform:translateY(330px)}}
+.t{clip-path:inset(0 100% 0 0);animation:t 1.6s steps(40) forwards}@keyframes t{to{clip-path:inset(0 0 0 0)}}
+.f{stroke-dasharray:90 910;animation:f 5s linear infinite}@keyframes f{to{stroke-dashoffset:-1000}}
+.x{animation:x 4s steps(1) infinite;opacity:0}@keyframes x{92%{opacity:.8;transform:translate(6px,0)}95%{opacity:.8;transform:translate(-6px,2px)}98%{opacity:0}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+.s{animation:s 4s linear infinite}@keyframes s{from{transform:translateX(-200px)}to{transform:translateX(950px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;clip-path:none!important}}</style><rect width="290" height="60" rx="14" fill="#070716"/><text x="145" y="38" font-size="21" fill="#ff2bd6" text-anchor="middle" class="p">Email</text><rect x="2" y="2" width="286" height="56" rx="13" fill="none" stroke="#ff2bd6" stroke-opacity=".4"/><rect x="2" y="2" width="286" height="56" rx="13" fill="none" stroke="#ff2bd6" stroke-width="3" pathLength="1000" class="f"/></svg>
